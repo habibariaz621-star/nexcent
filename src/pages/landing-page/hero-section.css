@@ -1,0 +1,32 @@
+.hero-section{
+    height: 599px;
+    padding: 0px 144px 0px 144px;
+    display: flex;
+    align-items: center;
+    gap: 104px;
+}
+.hero-section-content{
+    width: 657px;
+}
+.hero-section-heading{
+    font-size: 64px;
+    color: #4D4D4D;
+    font-weight: 600;
+}
+.sub-heading{
+    color: #4CAF4F;
+}
+.hero-section-description{
+    color: #717171;
+    margin-top: 16px;
+}
+.hero-section-button{
+    background-color: #4CAF4F;
+    width: 128px;
+    height: 52px;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    margin-top: 32px;
+}

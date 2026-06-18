@@ -1,0 +1,14 @@
+body{
+    margin: 0;
+    padding: 0;
+    background-color: #F5F7FA;
+}
+p {
+    margin-block-start: 0em;
+    margin-block-end: 0em;
+  }
+.main-container{
+    max-width: 1440px;
+    width: 100%;
+    margin: auto;
+}

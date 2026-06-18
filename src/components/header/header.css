@@ -1,0 +1,50 @@
+.main-wrapper{
+    padding: 0px 105px 0px 105px;
+    height: 84px;
+    display: flex;
+    align-items: center;
+}
+.header-wrapper{
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+}
+.login-button{
+    background-color: transparent;
+    height: 40px;
+    width: 77px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 14px;
+    color: #4CAF4F;
+    border: none;
+}
+.sigup-button{
+    background-color: #4CAF4F;
+    height: 40px;
+    width: 91px;
+    border-radius: 6px;
+    border: none;
+    cursor: pointer;
+    font-size: 14px;
+    color: white;
+}
+.header-button-wrapper{
+    display: flex;
+    gap: 14px;
+}
+
+.navigation{
+    width: 588px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: #18191F;
+}
+
+.navigation-link{
+    cursor: pointer;
+}
+.navigation-link:hover{
+    color: #4CAF4F;
+}
