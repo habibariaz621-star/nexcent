@@ -4,6 +4,7 @@
     display: flex;
     align-items: center;
     gap: 104px;
+    background: #F5F7FA;
 }
 .hero-section-content{
     width: 657px;
@@ -29,4 +30,62 @@
     border-radius: 6px;
     cursor: pointer;
     margin-top: 32px;
+}
+.comunity-title{
+    width: 541px;
+    margin: auto;
+    color: #4D4D4D;
+    font-weight: 600;
+    font-size: 36px;
+    text-align: center;
+    
+}
+.management-card-wrapper{
+    display: flex;
+    justify-content: space-between;
+    margin-top: 40px;
+    padding: 0px 144px 0px 144px;
+
+}
+.management-card{
+    width: 299px;
+}
+.membership-title{
+    color:"#4D4D4D";
+    font-size: 28px;
+    font-weight: 700;
+    text-align: center;
+    margin-top: 16px;
+    
+}
+.membership-description{
+    color: #717171;
+    font-size: 14px;
+    text-align: center;
+    width: 251px;
+    margin: auto;
+    margin-top: 8px;
+}
+.spending-ttile{
+    color: #4D4D4D;
+    font-weight: 600;
+    font-size: 36px;
+}
+.spending-description{
+    color: #717171;
+    font-size: 14px;
+    margin-top: 16px;
+}
+.learn-more{
+    background-color: #4CAF4F;
+    width: 151px;
+    height: 52px;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    margin-top: 31px;
+}
+.helping{
+    width: 500px;
 }

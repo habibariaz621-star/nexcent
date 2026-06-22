@@ -3,6 +3,7 @@
     height: 84px;
     display: flex;
     align-items: center;
+    background: #F5F7FA;
 }
 .header-wrapper{
     display: flex;
